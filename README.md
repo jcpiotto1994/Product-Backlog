@@ -1,2 +1,10 @@
-# Product-Backlog
-Objetivo  Projeto fictício para demonstrar gestão de backlog em Jira.  Ferramentas Jira Cloud Scrum Story Points Dashboard Estrutura 3 Épicos 6 Histórias 3 Sprints Critério de Priorização  Método MoSCoW.  Métricas Velocity Burndown Throughput
+README.md
+
+/backlog
+   backlog.pdf
+
+/screenshots
+   board.png
+   sprint1.png
+   sprint2.png
+   burndown.png
